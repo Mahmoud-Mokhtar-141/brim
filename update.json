@@ -3,11 +3,13 @@
   "date": "2026-11-30",
   "new": [
     "Brim now tells you when a new version is ready, with what changed and a button to update.",
-    "The eyes dance more calmly with the music: one soft hop per beat.",
-    "Prefer the classic bars? Switch off \"Dancing eyes\" in Settings → Media.",
+    "Move the notch: press and hold it, then drag it left or right.",
+    "Focus mode: when a video, game or app is full screen, Brim becomes a thin line. Touch the top edge to open it.",
+    "The eyes dance more calmly with the music. Prefer bars? Pick them in Settings → Media.",
     "Connect Google Calendar with one click."
   ],
   "fixed": [
-    "Unread WhatsApp messages no longer repeat in Alerts every minute."
+    "Unread WhatsApp messages no longer repeat in Alerts every minute.",
+    "Removed the thin light line along the top of the notch."
   ]
 }
