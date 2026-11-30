@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brim Island – a Dynamic Island for Windows</title>
+<meta name="description" content="Brim Island adds a small, smart island at the top of your Windows screen: music, notifications, calendar, timers and more.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f13);--ink:light-dark(#16161c,#ececf2);--dim:light-dark(#5a5a66,#a4a4b2);--line:light-dark(#e6e6ee,#2a2a33);--card:light-dark(#f6f5fb,#1a1a21);--acc:light-dark(#5b3fe0,#a593ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,sans-serif}
+main{max-width:820px;margin:0 auto;padding:clamp(36px,7vw,88px) max(5vw,18px)}
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.logo{flex:none;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle,#111 0 18%,transparent 19%),repeating-radial-gradient(circle,transparent 0 3px,rgba(0,0,0,.12) 3px 4px),conic-gradient(#f28c8c,#f5b36b,#c38cf2,#6fa8f5,#8ce0f2,#f28c8c)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0}
+.lead{font-size:clamp(18px,2.4vw,21px);color:var(--dim);max-width:60ch;margin:0 0 28px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin:40px 0}
+.grid div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.grid b{display:block;margin-bottom:4px}
+.grid span{color:var(--dim);font-size:15px}
+footer{border-top:1px solid var(--line);padding-top:18px;color:var(--dim);font-size:14px;display:flex;gap:18px;flex-wrap:wrap}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<header><span class="logo" aria-hidden="true"></span><h1>Brim Island</h1></header>
+<p class="lead">A small, smart island at the top of your Windows screen. Hover it to see what's playing, your latest notifications, today's events and more, without leaving what you're doing.</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9MVZRJHSF26N">Get it from Microsoft Store</a>
+<section class="grid">
+<div><b>Music</b><span>Cover art, controls and synced lyrics for whatever is playing.</span></div>
+<div><b>Notifications</b><span>Recent alerts from your apps in one tidy list.</span></div>
+<div><b>Calendar</b><span>Today's events from Google Calendar or any iCal link.</span></div>
+<div><b>Timers and clipboard</b><span>Quick timers and your last copied items, one hover away.</span></div>
+</section>
+<p>Brim runs on your PC. If you connect Google Calendar, Brim only reads your events to show them in the island; it never changes or shares them. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+<footer><span>Made by Mokh-Dev</span><a href="privacy.html">Privacy policy</a><a href="mailto:mahmouddado555@gmail.com">Contact</a></footer>
+</main>
+</body>
+</html>

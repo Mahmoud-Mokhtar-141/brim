@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brim Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121216);--ink:light-dark(#16161c,#ececf2);--dim:light-dark(#5a5a66,#a4a4b2);--line:light-dark(#e6e6ee,#2a2a33);--card:light-dark(#f6f5fb,#1b1b22);--acc:light-dark(#5b3fe0,#a593ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.08;margin:0 0 8px;text-wrap:balance}
+.meta{color:var(--dim);font-size:14px;margin:0 0 28px}
+h2{font-size:21px;line-height:1.25;margin:36px 0 8px}
+p,li{max-width:68ch}
+ul{padding-inline-start:1.2em}
+li{margin:4px 0}
+a{color:var(--acc)}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 8px}
+.sum div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.sum b{display:block;font-size:15px;margin-bottom:4px}
+.sum span{color:var(--dim);font-size:14.5px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{text-align:start;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--dim);font-size:13.5px}
+.mail{font-weight:600}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--dim)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Brim privacy policy</h1>
+<p class="meta">Effective 27 November 2026 · Applies to the Brim app for Windows</p>
+
+<p>Brim is a small app that sits at the top of your screen and shows things like the song that is playing, your calendar, notifications and your Claude Code status. It runs on your PC. The developer does not run any server for Brim and does not receive, collect, sell or share your data.</p>
+
+<div class="sum">
+  <div><b>Stays on your PC</b><span>Notifications, clipboard history, settings, system and Bluetooth info, and your calendar events once loaded.</span></div>
+  <div><b>Leaves your PC only to the service it belongs to</b><span>Calendar requests go to Google, Microsoft or the iCal link you add. Song names go to LRCLIB for lyrics. Claude usage checks go to Anthropic.</span></div>
+</div>
+
+<h2>What Brim reads and why</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why</th><th>Where it goes</th></tr></thead>
+<tbody>
+<tr><td>Now playing (title, artist, cover, playback state)</td><td>Show and control the current media</td><td>Stays on your PC, except title and artist, which are sent to <a href="https://lrclib.net">LRCLIB</a> to find synced lyrics</td></tr>
+<tr><td>Windows notifications</td><td>Show recent notifications in the Alerts section</td><td>Read from the Windows notification history on your PC. Never sent anywhere</td></tr>
+<tr><td>Clipboard</td><td>Clipboard history and pasting calendar links</td><td>Kept in memory while Brim runs. Never saved to disk or sent anywhere</td></tr>
+<tr><td>Calendar events</td><td>Show today and upcoming events</td><td>Fetched read-only from Google Calendar, Microsoft Outlook or the iCal links you add, straight to your PC</td></tr>
+<tr><td>Claude Code activity and plan usage</td><td>Show when Claude needs you and how much of your limit is left</td><td>Claude Code sends status to Brim on your own PC (127.0.0.1). Usage is read from Anthropic using the Claude Code sign-in already on your PC</td></tr>
+<tr><td>CPU, memory, disk, battery, Bluetooth devices</td><td>The PC and Devices sections</td><td>Stays on your PC</td></tr>
+<tr><td>Spotify "liked" state</td><td>Show and toggle the like button</td><td>Read from the Spotify window on your PC. Nothing is sent by Brim</td></tr>
+</tbody>
+</table>
+
+<h2>Google and Microsoft calendars</h2>
+<p>If you choose Connect, you sign in on the provider's own page in your browser. Brim asks only for read-only access to your calendars (Google: <code>calendar.readonly</code>; Microsoft: <code>Calendars.Read</code>). Brim never creates, changes or deletes events.</p>
+<ul>
+<li>The sign-in token is stored on your PC, encrypted with Windows so only your Windows account can read it.</li>
+<li>Events are loaded directly from Google or Microsoft to your PC and are not sent to anyone else.</li>
+<li>Choose Disconnect in Brim's settings to remove the token. For Google, Brim also asks Google to revoke it. You can remove access at any time from your Google or Microsoft account settings too.</li>
+</ul>
+<p>Brim's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>What Brim does not do</h2>
+<ul>
+<li>No accounts with the developer, no analytics, no tracking and no ads.</li>
+<li>No selling, renting or sharing of your data with anyone.</li>
+<li>No use of your data to train AI models.</li>
+</ul>
+
+<h2>Where your settings are kept</h2>
+<p>Settings, cached calendar and usage data, and the encrypted sign-in tokens are kept in Brim's folder under your Windows user profile (<code>%APPDATA%\notch</code>). Uninstalling Brim and deleting that folder removes everything.</p>
+
+<h2>Other services</h2>
+<p>When Brim contacts Google, Microsoft, Anthropic, LRCLIB or an iCal link you added, that service's own privacy policy applies to the request.</p>
+
+<h2>Children</h2>
+<p>Brim is not directed at children and does not knowingly collect information from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted here with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy in Brim: <span class="mail">mahmouddado555@gmail.com</span></p>
+</main>
+<script>{for(const t of document.querySelectorAll('table.stack')){const h=[...t.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=h[i]||'')}}</script>
+</body>
+</html>
