@@ -31,7 +31,7 @@ th{font-weight:600;color:var(--dim);font-size:13.5px}
 <body>
 <main>
 <h1>Brim privacy policy</h1>
-<p class="meta">Effective 27 November 2026 · Applies to the Brim app for Windows</p>
+<p class="meta">Effective 30 November 2026 · Applies to the Brim app for Windows</p>
 
 <p>Brim is a small app that sits at the top of your screen and shows things like the song that is playing, your calendar, notifications and your Claude Code status. It runs on your PC. The developer does not run any server for Brim and does not receive, collect, sell or share your data.</p>
 
@@ -46,7 +46,7 @@ th{font-weight:600;color:var(--dim);font-size:13.5px}
 <tbody>
 <tr><td>Now playing (title, artist, cover, playback state)</td><td>Show and control the current media</td><td>Stays on your PC, except title and artist, which are sent to <a href="https://lrclib.net">LRCLIB</a> to find synced lyrics</td></tr>
 <tr><td>Windows notifications</td><td>Show recent notifications in the Alerts section</td><td>Read from the Windows notification history on your PC. Never sent anywhere</td></tr>
-<tr><td>Clipboard</td><td>Clipboard history and pasting calendar links</td><td>Kept in memory while Brim runs. Never saved to disk or sent anywhere</td></tr>
+<tr><td>Clipboard</td><td>Clipboard history and pasting calendar links</td><td>Kept in memory while Brim runs. Items you pin are saved in Brim's folder on your PC so they stay after a restart. Never sent anywhere</td></tr>
 <tr><td>Calendar events</td><td>Show today and upcoming events</td><td>Fetched read-only from Google Calendar, Microsoft Outlook or the iCal links you add, straight to your PC</td></tr>
 <tr><td>Claude Code activity and plan usage</td><td>Show when Claude needs you and how much of your limit is left</td><td>Claude Code sends status to Brim on your own PC (127.0.0.1). Usage is read from Anthropic using the Claude Code sign-in already on your PC</td></tr>
 <tr><td>CPU, memory, disk, battery, Bluetooth devices</td><td>The PC and Devices sections</td><td>Stays on your PC</td></tr>
@@ -71,7 +71,7 @@ th{font-weight:600;color:var(--dim);font-size:13.5px}
 </ul>
 
 <h2>Where your settings are kept</h2>
-<p>Settings, cached calendar and usage data, and the encrypted sign-in tokens are kept in Brim's folder under your Windows user profile (<code>%APPDATA%\notch</code>). Uninstalling Brim and deleting that folder removes everything.</p>
+<p>Settings, pinned clipboard items, cached calendar and usage data, and the encrypted sign-in tokens are kept in Brim's folder under your Windows user profile (<code>%APPDATA%\notch</code>). Uninstalling Brim and deleting that folder removes everything.</p>
 
 <h2>Other services</h2>
 <p>When Brim contacts Google, Microsoft, Anthropic, LRCLIB or an iCal link you added, that service's own privacy policy applies to the request.</p>
