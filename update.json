@@ -1,12 +1,14 @@
 {
-  "version": "1.0.2",
-  "date": "2026-12-01",
+  "version": "1.0.3",
+  "date": "2026-12-02",
   "new": [
-    "Pin clipboard items: pinned items stay at the top, survive Clear, and are kept after a restart.",
-    "The clipboard now keeps up to 50 items, with scrolling.",
-    "Remove a single clipboard item with the × button."
+    "Focus mode button right in the notch, plus an option to turn it on automatically in full screen.",
+    "Media controls are always visible, and Brim sticks to what is actually playing.",
+    "Claude Code: usage limits refresh on their own, and you get a nudge when Claude needs your OK.",
+    "Devices now shows your audio devices only, with their type."
   ],
   "fixed": [
-    "Alerts now scroll through all your recent notifications, not just the last 8."
+    "Brim not opening on some PCs.",
+    "Settings opening behind other windows, and a flicker in the clipboard list."
   ]
 }
